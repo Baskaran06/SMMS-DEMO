@@ -1,0 +1,1913 @@
+﻿[
+    {
+        "filename":  "logo.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/logo/logo.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  1024,
+        "height":  323,
+        "format":  "PNG",
+        "category":  "metadata",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/metadata/logo.png",
+        "size_bytes":  51412
+    },
+    {
+        "filename":  "11.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/about/11.png",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  1920,
+        "height":  880,
+        "format":  "PNG",
+        "category":  "hero",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/hero/11.png",
+        "size_bytes":  2838047
+    },
+    {
+        "filename":  "22.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/about/22.png",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  1920,
+        "height":  880,
+        "format":  "PNG",
+        "category":  "hero",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/hero/22.png",
+        "size_bytes":  2545828
+    },
+    {
+        "filename":  "popup.gif",
+        "source_url":  "https://shrimaruthischool.com/assets/images/popup.gif",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  992,
+        "height":  701,
+        "format":  "GIF",
+        "category":  "metadata",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/metadata/popup.gif",
+        "size_bytes":  693913
+    },
+    {
+        "filename":  "about-01.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/about/01.png",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  1024,
+        "height":  683,
+        "format":  "PNG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/about-01.png",
+        "size_bytes":  187443
+    },
+    {
+        "filename":  "01.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/01.png",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "02.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/02.png",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "01.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/01.jpg",
+        "discovered_on_pages":  [
+                                    "index.php"
+                                ],
+        "width":  920,
+        "height":  500,
+        "format":  "JPEG",
+        "category":  "activities",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/activities/01.jpg",
+        "size_bytes":  185578
+    },
+    {
+        "filename":  "botany-lab.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/botany-lab.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "laboratories",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/laboratories/botany-lab.jpg",
+        "size_bytes":  121363
+    },
+    {
+        "filename":  "chemistry-lab.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/chemistry-lab.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "laboratories",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/laboratories/chemistry-lab.jpg",
+        "size_bytes":  140433
+    },
+    {
+        "filename":  "computer-lab.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/computer-lab.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "laboratories",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/laboratories/computer-lab.jpg",
+        "size_bytes":  101897
+    },
+    {
+        "filename":  "biology-lab.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/biology-lab.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "laboratories",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/laboratories/biology-lab.jpg",
+        "size_bytes":  143197
+    },
+    {
+        "filename":  "physics-lab.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/physics-lab.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "laboratories",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/laboratories/physics-lab.jpg",
+        "size_bytes":  145511
+    },
+    {
+        "filename":  "classroom.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/classroom.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "classrooms",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/classrooms/classroom.jpg",
+        "size_bytes":  168377
+    },
+    {
+        "filename":  "kida-play-area.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/kida-play-area.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/kida-play-area.jpg",
+        "size_bytes":  244480
+    },
+    {
+        "filename":  "yoga.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/yoga.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  600,
+        "height":  459,
+        "format":  "JPEG",
+        "category":  "sports",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/sports/yoga.jpg",
+        "size_bytes":  74678
+    },
+    {
+        "filename":  "yoga.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/yoga.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "karate.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/karate.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  600,
+        "height":  459,
+        "format":  "JPEG",
+        "category":  "sports",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/sports/karate.jpg",
+        "size_bytes":  83596
+    },
+    {
+        "filename":  "karate.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/karate.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "volleyball.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/volleyball.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  600,
+        "height":  459,
+        "format":  "JPEG",
+        "category":  "sports",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/sports/volleyball.jpg",
+        "size_bytes":  119975
+    },
+    {
+        "filename":  "volleyball.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/volleyball.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "kho-kho.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/kho-kho.jpg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  600,
+        "height":  459,
+        "format":  "JPEG",
+        "category":  "sports",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/sports/kho-kho.jpg",
+        "size_bytes":  91982
+    },
+    {
+        "filename":  "kho-kho.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/kho-kho.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "01.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/footer/icon/01.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "02.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/footer/icon/02.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "03.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/footer/icon/03.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "logo-footer.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/logo-footer.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  294,
+        "height":  319,
+        "format":  "PNG",
+        "category":  "metadata",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/metadata/logo-footer.png",
+        "size_bytes":  146693
+    },
+    {
+        "filename":  "facebook.svg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/facebook.svg",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "qr-code.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/qr-code.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  1003,
+        "height":  1003,
+        "format":  "PNG",
+        "category":  "metadata",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/metadata/qr-code.png",
+        "size_bytes":  67698
+    },
+    {
+        "filename":  "vjm.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/vjm.png",
+        "discovered_on_pages":  [
+                                    "index.php",
+                                    "about-our-school.php",
+                                    "correspondent.php",
+                                    "principal.php",
+                                    "our-objectives.php",
+                                    "facilities.php",
+                                    "academic.php",
+                                    "school-curriculum.php",
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php",
+                                    "co-curricular-activities.php",
+                                    "award.php",
+                                    "event-gallery.php",
+                                    "image-gallery.php",
+                                    "video-gallery.php",
+                                    "admission.php",
+                                    "career.php",
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "about-school.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/about-school.jpg",
+        "discovered_on_pages":  [
+                                    "about-our-school.php"
+                                ],
+        "width":  1000,
+        "height":  829,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/about-school.jpg",
+        "size_bytes":  446746
+    },
+    {
+        "filename":  "correspondent.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/correspondent.jpg",
+        "discovered_on_pages":  [
+                                    "correspondent.php"
+                                ],
+        "width":  1000,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/correspondent.jpg",
+        "size_bytes":  128938
+    },
+    {
+        "filename":  "principal.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/principal.jpg",
+        "discovered_on_pages":  [
+                                    "principal.php"
+                                ],
+        "width":  1000,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/principal.jpg",
+        "size_bytes":  178198
+    },
+    {
+        "filename":  "our-objectives.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/our-objectives.jpg",
+        "discovered_on_pages":  [
+                                    "our-objectives.php"
+                                ],
+        "width":  800,
+        "height":  533,
+        "format":  "JPEG",
+        "category":  "classrooms",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/classrooms/our-objectives.jpg",
+        "size_bytes":  141798
+    },
+    {
+        "filename":  "transport.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/transport.jpg",
+        "discovered_on_pages":  [
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/transport.jpg",
+        "size_bytes":  149461
+    },
+    {
+        "filename":  "smart-class.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/smart-class.jpg",
+        "discovered_on_pages":  [
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "classrooms",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/classrooms/smart-class.jpg",
+        "size_bytes":  143595
+    },
+    {
+        "filename":  "ro-water-facility.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/ro-water-facility.jpg",
+        "discovered_on_pages":  [
+                                    "facilities.php"
+                                ],
+        "width":  1024,
+        "height":  801,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/ro-water-facility.jpg",
+        "size_bytes":  92452
+    },
+    {
+        "filename":  "academic.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/academic.jpg",
+        "discovered_on_pages":  [
+                                    "academic.php"
+                                ],
+        "width":  1000,
+        "height":  667,
+        "format":  "JPEG",
+        "category":  "hero",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/hero/academic.jpg",
+        "size_bytes":  151795
+    },
+    {
+        "filename":  "feature-bg.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/feature/bg.jpg",
+        "discovered_on_pages":  [
+                                    "school-curriculum.php"
+                                ],
+        "width":  740,
+        "height":  770,
+        "format":  "JPEG",
+        "category":  "hero",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/hero/feature-bg.jpg",
+        "size_bytes":  327140
+    },
+    {
+        "filename":  "school-working-hours.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/school-working-hours.jpg",
+        "discovered_on_pages":  [
+                                    "school-working-hours.php",
+                                    "rules-and-regulations.php",
+                                    "payment-of-fees.php"
+                                ],
+        "width":  1000,
+        "height":  489,
+        "format":  "JPEG",
+        "category":  "campus",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/campus/school-working-hours.jpg",
+        "size_bytes":  297368
+    },
+    {
+        "filename":  "co-curricular-activities1.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/co-curricular-activities1.jpg",
+        "discovered_on_pages":  [
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  1000,
+        "height":  625,
+        "format":  "JPEG",
+        "category":  "activities",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/activities/co-curricular-activities1.jpg",
+        "size_bytes":  177402
+    },
+    {
+        "filename":  "co-curricular-activities2.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/co-curricular-activities2.jpg",
+        "discovered_on_pages":  [
+                                    "co-curricular-activities.php"
+                                ],
+        "width":  1000,
+        "height":  667,
+        "format":  "JPEG",
+        "category":  "activities",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/activities/co-curricular-activities2.jpg",
+        "size_bytes":  165945
+    },
+    {
+        "filename":  "new-1.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/new/1.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/new-1.jpg",
+        "size_bytes":  178933
+    },
+    {
+        "filename":  "new-2.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/new/2.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/new-2.jpg",
+        "size_bytes":  263409
+    },
+    {
+        "filename":  "new-3.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/new/3.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/new-3.jpg",
+        "size_bytes":  266529
+    },
+    {
+        "filename":  "new-4.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/new/4.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/new-4.jpg",
+        "size_bytes":  272746
+    },
+    {
+        "filename":  "new-5.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/new/5.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/new-5.jpg",
+        "size_bytes":  91287
+    },
+    {
+        "filename":  "award-17.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/17.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-17.jpg",
+        "size_bytes":  357898
+    },
+    {
+        "filename":  "award-1.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/1.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-1.jpg",
+        "size_bytes":  241090
+    },
+    {
+        "filename":  "award-2.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/2.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-2.jpg",
+        "size_bytes":  219067
+    },
+    {
+        "filename":  "award-3.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/3.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-3.jpg",
+        "size_bytes":  229944
+    },
+    {
+        "filename":  "award-4.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/4.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-4.jpg",
+        "size_bytes":  214430
+    },
+    {
+        "filename":  "award-5.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/5.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-5.jpg",
+        "size_bytes":  195353
+    },
+    {
+        "filename":  "award-6.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/6.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-6.jpg",
+        "size_bytes":  158226
+    },
+    {
+        "filename":  "award-7.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/7.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-7.jpg",
+        "size_bytes":  174253
+    },
+    {
+        "filename":  "award-8.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/8.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-8.jpg",
+        "size_bytes":  224639
+    },
+    {
+        "filename":  "award-9.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/9.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-9.jpg",
+        "size_bytes":  192987
+    },
+    {
+        "filename":  "award-10.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/10.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-10.jpg",
+        "size_bytes":  183897
+    },
+    {
+        "filename":  "award-11.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/11.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-11.jpg",
+        "size_bytes":  204166
+    },
+    {
+        "filename":  "award-12.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/12.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-12.jpg",
+        "size_bytes":  204093
+    },
+    {
+        "filename":  "award-13.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/13.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-13.jpg",
+        "size_bytes":  201101
+    },
+    {
+        "filename":  "award-14.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/14.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-14.jpg",
+        "size_bytes":  200403
+    },
+    {
+        "filename":  "award-16.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/16.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-16.jpg",
+        "size_bytes":  254448
+    },
+    {
+        "filename":  "award-15.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/15.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-15.jpg",
+        "size_bytes":  236580
+    },
+    {
+        "filename":  "award-18.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/award/18.jpg",
+        "discovered_on_pages":  [
+                                    "award.php"
+                                ],
+        "width":  1280,
+        "height":  853,
+        "format":  "JPEG",
+        "category":  "achievements",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/achievements/award-18.jpg",
+        "size_bytes":  111890
+    },
+    {
+        "filename":  "science-exhibition.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/science-exhibition.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/science-exhibition.jpg",
+        "size_bytes":  447493
+    },
+    {
+        "filename":  "science-exhibition-2.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/science-exhibition-2.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/science-exhibition-2.jpg",
+        "size_bytes":  432552
+    },
+    {
+        "filename":  "abdul-kalam-birthday.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/abdul-kalam-birthday.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/abdul-kalam-birthday.jpg",
+        "size_bytes":  398419
+    },
+    {
+        "filename":  "childrents-day.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/childrents-day.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/childrents-day.jpg",
+        "size_bytes":  400320
+    },
+    {
+        "filename":  "christmas.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/christmas.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/christmas.jpg",
+        "size_bytes":  383163
+    },
+    {
+        "filename":  "dengue.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/dengue.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/dengue.jpg",
+        "size_bytes":  343573
+    },
+    {
+        "filename":  "excursion.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/excursion.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/excursion.jpg",
+        "size_bytes":  392978
+    },
+    {
+        "filename":  "independance-day.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/independance-day.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/independance-day.jpg",
+        "size_bytes":  467437
+    },
+    {
+        "filename":  "krishna-jayanthi.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/krishna-jayanthi.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/krishna-jayanthi.jpg",
+        "size_bytes":  509484
+    },
+    {
+        "filename":  "save-water.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/save-water.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  2000,
+        "height":  1414,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/save-water.jpg",
+        "size_bytes":  420388
+    },
+    {
+        "filename":  "awards.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/awards.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  1600,
+        "height":  1200,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/awards.jpg",
+        "size_bytes":  1106674
+    },
+    {
+        "filename":  "awards1.jpg",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/awards1.jpg",
+        "discovered_on_pages":  [
+                                    "event-gallery.php"
+                                ],
+        "width":  1600,
+        "height":  1200,
+        "format":  "JPEG",
+        "category":  "events",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/events/awards1.jpg",
+        "size_bytes":  826732
+    },
+    {
+        "filename":  "DSC_7462.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7462.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7462.JPG",
+        "size_bytes":  236653
+    },
+    {
+        "filename":  "DSC_7471.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7471.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7471.JPG",
+        "size_bytes":  520055
+    },
+    {
+        "filename":  "DSC_7502.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7502.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7502.JPG",
+        "size_bytes":  251323
+    },
+    {
+        "filename":  "DSC_7521.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7521.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7521.JPG",
+        "size_bytes":  221102
+    },
+    {
+        "filename":  "DSC_7581.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7581.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7581.JPG",
+        "size_bytes":  417126
+    },
+    {
+        "filename":  "DSC_7583.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7583.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7583.JPG",
+        "size_bytes":  372440
+    },
+    {
+        "filename":  "DSC_7588.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7588.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7588.JPG",
+        "size_bytes":  324945
+    },
+    {
+        "filename":  "DSC_7590.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7590.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7590.JPG",
+        "size_bytes":  381273
+    },
+    {
+        "filename":  "DSC_7591.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7591.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7591.JPG",
+        "size_bytes":  186726
+    },
+    {
+        "filename":  "DSC_7596.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7596.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7596.JPG",
+        "size_bytes":  190928
+    },
+    {
+        "filename":  "DSC_7597.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7597.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7597.JPG",
+        "size_bytes":  190950
+    },
+    {
+        "filename":  "DSC_7634.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7634.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7634.JPG",
+        "size_bytes":  192224
+    },
+    {
+        "filename":  "DSC_7640.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7640.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7640.JPG",
+        "size_bytes":  300670
+    },
+    {
+        "filename":  "DSC_7642.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7642.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7642.JPG",
+        "size_bytes":  356719
+    },
+    {
+        "filename":  "DSC_7648.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7648.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7648.JPG",
+        "size_bytes":  173725
+    },
+    {
+        "filename":  "DSC_7652.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7652.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7652.JPG",
+        "size_bytes":  202218
+    },
+    {
+        "filename":  "DSC_7659.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7659.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7659.JPG",
+        "size_bytes":  221800
+    },
+    {
+        "filename":  "DSC_7663.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7663.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7663.JPG",
+        "size_bytes":  210744
+    },
+    {
+        "filename":  "DSC_7666.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7666.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7666.JPG",
+        "size_bytes":  189440
+    },
+    {
+        "filename":  "DSC_7674.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7674.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7674.JPG",
+        "size_bytes":  222738
+    },
+    {
+        "filename":  "DSC_7675.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7675.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7675.JPG",
+        "size_bytes":  205509
+    },
+    {
+        "filename":  "DSC_7682.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7682.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7682.JPG",
+        "size_bytes":  178407
+    },
+    {
+        "filename":  "DSC_7703.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7703.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7703.JPG",
+        "size_bytes":  248219
+    },
+    {
+        "filename":  "DSC_7714.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7714.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7714.JPG",
+        "size_bytes":  194681
+    },
+    {
+        "filename":  "DSC_7768.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7768.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7768.JPG",
+        "size_bytes":  337820
+    },
+    {
+        "filename":  "DSC_7774.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7774.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7774.JPG",
+        "size_bytes":  310910
+    },
+    {
+        "filename":  "DSC_7800.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7800.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7800.JPG",
+        "size_bytes":  273602
+    },
+    {
+        "filename":  "DSC_7823.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7823.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7823.JPG",
+        "size_bytes":  407997
+    },
+    {
+        "filename":  "DSC_7829.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7829.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7829.JPG",
+        "size_bytes":  225179
+    },
+    {
+        "filename":  "DSC_7833.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/DSC_7833.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/DSC_7833.JPG",
+        "size_bytes":  205241
+    },
+    {
+        "filename":  "SBD_2020.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/SBD_2020.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/SBD_2020.JPG",
+        "size_bytes":  321931
+    },
+    {
+        "filename":  "SBD_2021.JPG",
+        "source_url":  "https://shrimaruthischool.com/assets/images/gallery/SBD_2021.JPG",
+        "discovered_on_pages":  [
+                                    "image-gallery.php"
+                                ],
+        "width":  1500,
+        "height":  1000,
+        "format":  "JPEG",
+        "category":  "gallery",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/images/gallery/SBD_2021.JPG",
+        "size_bytes":  381550
+    },
+    {
+        "filename":  "video1.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/video1.png",
+        "discovered_on_pages":  [
+                                    "video-gallery.php"
+                                ],
+        "width":  1280,
+        "height":  720,
+        "format":  "PNG",
+        "category":  "videos",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/videos/video1.png",
+        "size_bytes":  424510
+    },
+    {
+        "filename":  "video2.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/video2.png",
+        "discovered_on_pages":  [
+                                    "video-gallery.php"
+                                ],
+        "width":  1280,
+        "height":  720,
+        "format":  "PNG",
+        "category":  "videos",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/videos/video2.png",
+        "size_bytes":  365948
+    },
+    {
+        "filename":  "video3.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/video3.png",
+        "discovered_on_pages":  [
+                                    "video-gallery.php"
+                                ],
+        "width":  1280,
+        "height":  720,
+        "format":  "PNG",
+        "category":  "videos",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/videos/video3.png",
+        "size_bytes":  185634
+    },
+    {
+        "filename":  "video4.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/video4.png",
+        "discovered_on_pages":  [
+                                    "video-gallery.php"
+                                ],
+        "width":  640,
+        "height":  352,
+        "format":  "PNG",
+        "category":  "videos",
+        "download_status":  "downloaded",
+        "local_path":  "school-assets/videos/video4.png",
+        "size_bytes":  105290
+    },
+    {
+        "filename":  "01.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/contact/01.png",
+        "discovered_on_pages":  [
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "02.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/contact/02.png",
+        "discovered_on_pages":  [
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "03.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/contact/03.png",
+        "discovered_on_pages":  [
+                                    "contact.php"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "ajax-loader.gif",
+        "source_url":  "https://shrimaruthischool.com/assets/css/ajax-loader.gif",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/slick-theme.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "bg-shape.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/footer/bg-shape.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/main.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "facility-shape.png",
+        "source_url":  "https://shrimaruthischool.com/assets/css/img/facility-shape.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/main.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "quote.png",
+        "source_url":  "https://shrimaruthischool.com/assets/css/img/quote.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/main.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "quote2.png",
+        "source_url":  "https://shrimaruthischool.com/assets/css/img/quote2.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/main.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "overlay.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/overlay.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/colorbox.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "loading_background.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/loading_background.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/colorbox.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "loading.gif",
+        "source_url":  "https://shrimaruthischool.com/assets/images/loading.gif",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/colorbox.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    },
+    {
+        "filename":  "controls.png",
+        "source_url":  "https://shrimaruthischool.com/assets/images/controls.png",
+        "discovered_on_pages":  [
+                                    "https://shrimaruthischool.com/assets/css/colorbox.css"
+                                ],
+        "width":  null,
+        "height":  null,
+        "format":  null,
+        "category":  "excluded",
+        "download_status":  "excluded",
+        "local_path":  null,
+        "size_bytes":  null
+    }
+]

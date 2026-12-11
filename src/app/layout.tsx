@@ -1,16 +1,13 @@
 import type { Metadata } from 'next';
+import '@fontsource/fraunces/500.css';
 import '@fontsource/fraunces/600.css';
-import '@fontsource/fraunces/700.css';
-import '@fontsource/fraunces/600-italic.css';
-import '@fontsource/oswald/500.css';
-import '@fontsource/oswald/700.css';
-import '@fontsource/plus-jakarta-sans/400.css';
-import '@fontsource/plus-jakarta-sans/500.css';
-import '@fontsource/plus-jakarta-sans/600.css';
-import '@fontsource/plus-jakarta-sans/700.css';
-import '@fontsource/jetbrains-mono/500.css';
-import '@fontsource/jetbrains-mono/700.css';
+import '@fontsource/fraunces/400-italic.css';
+import '@fontsource/outfit/400.css';
+import '@fontsource/outfit/500.css';
+import '@fontsource/outfit/600.css';
 import '../index.css';
+import '../interior.css';
+import '../homehero.css';
 import { SiteFrame } from '../components/SiteFrame';
 
 export const metadata: Metadata = {

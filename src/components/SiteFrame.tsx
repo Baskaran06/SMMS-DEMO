@@ -4,6 +4,7 @@ import { useEffect, type ReactNode } from 'react';
 import { usePathname } from 'next/navigation';
 import { SiteHeader } from './SiteHeader';
 import { SiteFooter } from './SiteFooter';
+import { SchoolMotion } from './SchoolMotion';
 import { MotionProvider, useMotion } from '../context/MotionContext';
 
 const ROUTE_TITLES: Record<string, string> = {
@@ -40,6 +41,7 @@ function FrameContent({ children }: { children: ReactNode }) {
   return (
     <div className={`app-shell min-h-screen flex flex-col bg-[#FAF6EE] text-[#0D1B33]${paused ? ' motion-paused' : ''}`}>
       <RouteEffects />
+      <SchoolMotion />
       <SiteHeader />
       <main className="flex-1 overflow-x-clip">
         <div key={pathname} className="route-transition">{children}</div>

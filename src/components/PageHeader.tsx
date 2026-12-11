@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { ChevronRight } from './icons';
+import { ArrowUpRight, ChevronRight } from './icons';
+import { SCHOOL_INFO } from '../data/schoolData';
 
 interface PageHeaderProps {
   eyebrow: string;
@@ -10,48 +11,40 @@ interface PageHeaderProps {
   imageAlt?: string;
 }
 
-export function PageHeader({
-  eyebrow,
-  title,
-  description,
-  breadcrumb,
-  image = '/assets/images/campus/school-working-hours.jpg',
-  imageAlt = 'Shri Maruthi Matriculation Higher Secondary School campus',
-}: PageHeaderProps) {
+export function PageHeader({ eyebrow, title, description, breadcrumb, image = '/assets/images/campus/school-working-hours.jpg', imageAlt = 'Shri Maruthi Matriculation Higher Secondary School campus' }: PageHeaderProps) {
+  const slug = breadcrumb.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  const variant = slug.includes('admission') ? 'admissions' : slug.includes('gallery') ? 'gallery' : slug.includes('academic') || slug.includes('curriculum') ? 'learning' : slug.includes('achievement') ? 'achievements' : slug.includes('leadership') ? 'leadership' : slug.includes('sport') ? 'sports' : slug.includes('activit') || slug.includes('co-curricular') ? 'activities' : slug.includes('facilit') || slug.includes('laborator') ? 'campus' : slug.includes('contact') ? 'contact' : 'school';
+  const action = variant === 'admissions'
+    ? { href: SCHOOL_INFO.zohoAdmissionForm, label: 'Start an application', external: true }
+    : variant === 'contact'
+      ? { href: SCHOOL_INFO.zohoContactForm, label: 'Send an enquiry', external: true }
+      : variant === 'gallery'
+        ? { href: '/contact', label: 'Plan a campus visit', external: false }
+        : variant === 'campus' || variant === 'sports' || variant === 'activities'
+          ? { href: '/contact', label: 'Visit the campus', external: false }
+          : variant === 'achievements'
+            ? { href: '/academics', label: 'Explore academics', external: false }
+            : { href: '/admissions', label: 'Admissions at Shri Maruthi', external: false };
+  const sectionLinks = variant === 'learning'
+    ? [{ label: 'Academics', href: '/academics' }, { label: 'Curriculum', href: '/curriculum' }, { label: 'Board results', href: '/achievements' }]
+    : variant === 'campus' || variant === 'sports' || variant === 'activities'
+      ? [{ label: 'Facilities', href: '/facilities' }, { label: 'Laboratories', href: '/laboratories' }, { label: 'Sports', href: '/sports' }, { label: 'Activities', href: '/activities' }, { label: 'Gallery', href: '/gallery' }]
+      : variant === 'admissions'
+        ? [{ label: 'Admissions', href: '/admissions' }, { label: 'Academics', href: '/academics' }, { label: 'Curriculum', href: '/curriculum' }, { label: 'Contact', href: '/contact' }]
+        : variant === 'contact'
+          ? [{ label: 'Contact', href: '/contact' }, { label: 'Admissions', href: '/admissions' }, { label: 'Campus & facilities', href: '/facilities' }]
+          : [{ label: 'About the school', href: '/about' }, { label: 'Leadership', href: '/leadership' }, { label: 'Admissions', href: '/admissions' }];
   return (
-    <section className="page-header relative bg-[#061A3D] text-white overflow-hidden border-b border-[#E5A11A]/25 pt-24 sm:pt-28">
-      <div className="page-header__image absolute inset-0">
-        <img
-          src={image}
-          alt={imageAlt}
-          fetchPriority="high"
-          className="w-full h-full object-cover opacity-25"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061A3D] via-[#0C357A]/88 to-[#061A3D]/80" />
+    <section className={`route-hero route-hero--${variant}`}>
+      <div className="route-hero__copy">
+        <nav aria-label="Breadcrumb" className="route-hero__breadcrumb"><Link href="/">Home</Link><ChevronRight size={14} aria-hidden="true" /><span>{breadcrumb}</span></nav>
+        <p className="eyebrow">{eyebrow}</p>
+        <h1>{title}</h1>
+        <p className="route-hero__description">{description}</p>
+        <a href={action.href} className="route-hero__action" target={action.external ? '_blank' : undefined} rel={action.external ? 'noreferrer' : undefined}>{action.label} <ArrowUpRight size={15} aria-hidden="true" /></a>
       </div>
-
-      <div className="page-header__content relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-18">
-        <nav aria-label="Breadcrumb" className="page-header__breadcrumb flex items-center gap-2 text-xs text-white/70 mb-4">
-          <Link href="/" className="hover:text-[#E5A11A] transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-[#E5A11A]" aria-hidden="true" />
-          <span className="text-[#F7E6B5] font-medium">{breadcrumb}</span>
-        </nav>
-
-        <span className="page-header__eyebrow font-condensed text-xs sm:text-sm tracking-[0.2em] uppercase text-[#E5A11A]">
-          {eyebrow}
-        </span>
-        <h1
-          className="page-header__title mt-2 font-display font-bold tracking-tight text-white max-w-3xl text-balance"
-          style={{ fontSize: 'clamp(2.1rem, 4vw, 3.5rem)' }}
-        >
-          {title}
-        </h1>
-        <p className="page-header__description mt-4 text-base sm:text-lg text-white/82 max-w-2xl leading-relaxed">
-          {description}
-        </p>
-      </div>
+      <figure className="route-hero__visual"><img src={image} alt={imageAlt} fetchPriority="high" data-reveal-image /><figcaption><span>SHRI MARUTHI SCHOOL</span><span>V. Madepalli · Krishnagiri</span></figcaption></figure>
+      <nav className="section-trail" aria-label="Explore this section"><span>Explore this section</span>{sectionLinks.map((item) => <Link key={item.href} href={item.href}>{item.label}<ArrowUpRight size={13} aria-hidden="true" /></Link>)}</nav>
     </section>
   );
 }
